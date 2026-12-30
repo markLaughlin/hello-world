@@ -1,8 +1,8 @@
-1. Create a new branch based on main.
-2. Edit your files in the new branch.
-3. Commit your changes.
-4. Push your commits to GitHub (if working locally).
-5. Create a pull request to propose merging your branch into main.
+1. Create a repository
+2. Create a branch
+3. Make and commit changes
+4. Open a pull request (then ask for review or review alone)
+5. Merge your pull request
 6. Review the changes.
 7. Merge the pull request into main.
 8. Delete the new branch (optional, but good housekeeping).
